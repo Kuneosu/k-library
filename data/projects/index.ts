@@ -65,6 +65,71 @@ export const projects = [
     "updated_at\r": "2025-09-05 01:10:57.048305+00"
   },
   {
+    "id": "2e040979-4980-46df-91bf-c7c5a2185e9e",
+    "name": "Clean Bar",
+    "description": "메뉴 막대는 깔끔하게, 숨긴 앱은 필요한 순간에. 네 가지 보기 방식으로 사용하는 macOS 메뉴 막대 정리 앱.",
+    "long_description": "macOS 메뉴 막대 아이콘을 앱별로 숨기고 필요할 때 다시 사용하는 Swift · AppKit · SwiftUI 기반 개인용 실험 프로젝트입니다. 패널, 투명한 상단바 오버레이, 세로 리스트, 컴팩트 바 중 원하는 보기를 선택하고 숨긴 앱의 실제 메뉴를 열 수 있습니다. 선택한 앱만 잠시 표시하며 메뉴 사용이 끝나면 다시 숨깁니다. 다섯 가지 테마, 단축키, 패널 순서와 설정 저장, 모두 표시·관리 일시 중지 및 비정상 종료 후 안전 시작을 제공합니다. 현재 빌드는 Apple Silicon용이며 macOS 27.2에서 핵심 흐름을 검증했습니다. 비공개 Apple 프레임워크에 의존하므로 OS 업데이트와 다른 앱·화면 환경에 따라 동작이 달라질 수 있습니다. 첨부한 다섯 장은 v0.1.5 설치본의 실제 사용 화면입니다.",
+    "tech_stack": [
+      "Swift 6",
+      "AppKit",
+      "SwiftUI",
+      "Objective-C",
+      "Accessibility API",
+      "ServiceManagement",
+      "UserDefaults"
+    ],
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-03",
+    "version": "0.1.5",
+    "category": "Tool",
+    "status": "개발중",
+    "size": "Medium",
+    "github_url": "https://github.com/Kuneosu/clean-bar",
+    "vercel_url": null,
+    "npm_url": null,
+    "demo_url": null,
+    "features": [
+      "선택한 앱의 메뉴 막대 아이콘 숨김과 표시 정책 저장",
+      "패널·상단바·리스트·컴팩트 바의 네 가지 보기 방식",
+      "선택한 앱만 임시 표시해 실제 메뉴를 호출하고 사용 후 다시 숨김",
+      "배경이 투명한 상단바 오버레이와 고정된 펼치기·접기 토글",
+      "기본·HUD·다크·페이퍼·오션의 다섯 가지 테마",
+      "전역 단축키 변경, 앱 이름 툴팁, 패널 순서와 설정 저장",
+      "모두 표시·관리 일시 중지·비정상 종료 후 안전 시작",
+      "선택적 로그인 실행과 진단 이벤트 확인·파일 저장"
+    ],
+    "screenshots": [
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/clean-bar/1.png?raw=true",
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/clean-bar/2.png?raw=true",
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/clean-bar/3.png?raw=true",
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/clean-bar/4.png?raw=true",
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/clean-bar/5.png?raw=true"
+    ],
+    "highlights": [
+      "숨긴 앱의 실제 메뉴 호출과 재숨김을 하나의 사용 흐름으로 연결",
+      "메뉴 사용 중이나 재숨김 대기 중에도 다시 펼칠 수 있는 상단바",
+      "외부 패키지와 반복 화면 캡처 없이 동작하는 네이티브 메뉴 막대 앱",
+      "자동 검사 38개와 실제 메뉴 호출·숨김·복구 검증을 구분해 기록"
+    ],
+    "challenges": [
+      "비공개 MenuBarClientCore 의존성을 Objective-C 연결부로 격리하고 실패·종료 시 표시 복구",
+      "Accessibility API 반환값과 실제 메뉴·팝업 상태의 차이를 고려한 호출·종료 감지",
+      "아이콘 재배치와 메뉴 사용 상태 변화 중에도 상단바 위치와 펼침 상태 유지",
+      "로컬 임시 서명 교체에 따른 접근성 권한 재등록과 설치 위치 제약 대응"
+    ],
+    "learnings": [
+      "AppKit의 NSStatusItem·NSPanel과 SwiftUI를 연결하는 메뉴 막대 앱 구조",
+      "앱별 숨김 정책과 메뉴 조작 상태를 분리해 안전하게 복구하는 설계",
+      "UserDefaults·Codable을 활용한 설정 보존과 비정상 종료 감지",
+      "단위 검사와 실제 OS 통합 검증의 범위·증거·한계를 구분하는 방법"
+    ],
+    "stars": 0,
+    "downloads": 0,
+    "contributors": 1,
+    "created_at": "2026-11-03 00:00:00.000000+00",
+    "updated_at": "2026-11-03 00:00:00.000000+00"
+  },
+  {
     "id": "CA5E0B93-C8A6-4C17-82F7-3AE11C540B92",
     "name": "dep-clean",
     "description": "CLI tool to find and delete dependency/cache directories like node_modules, venv, __pycache__",
