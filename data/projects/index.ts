@@ -713,6 +713,54 @@ export const projects = [
     "contributors": 1,
     "created_at": "2025-09-04 09:16:56.534236+00",
     "updated_at\r": "2025-09-04 23:53:47.371797+00"
+  },
+  {
+    "id": "68528159-b50d-4937-9fe4-23c7ab113ce1",
+    "name": "the-world-of-kwonsu",
+    "description": "책·미디어·게임·경험·공부 기록을 한글로 검색하고, 연표와 위키로 다시 찾아보는 개인 아카이브입니다.",
+    "long_description": "독서 노트와 일상의 경험을 한곳에 모았습니다. 연표에서는 같은 시기에 남긴 기록을, 위키에서는 같은 주제나 인물로 이어지는 기록을 읽을 수 있습니다. 독서 통계는 완독한 시기를 기준으로 월별·연도별 흐름을 보여줍니다.",
+    "tech_stack": [
+      "Next.js 15",
+      "React 19",
+      "TypeScript 5",
+      "Tailwind CSS 4",
+      "Zod 3",
+      "MiniSearch 7"
+    ],
+    "start_date": "2026-04-27",
+    "end_date": "2026-11-26",
+    "version": "0.1.0",
+    "category": "Web",
+    "status": "진행중",
+    "size": "Large",
+    "github_url": null,
+    "vercel_url": "https://the-world-of-kwonsu.vercel.app",
+    "npm_url": null,
+    "demo_url": null,
+    "features": [
+      "다섯 카테고리의 기록 탐색과 한글 검색",
+      "연표와 주제·인물별 위키로 기록 연결",
+      "월별·연도별 완독 권수와 독서 상태 집계",
+      "게시글별 비밀번호 잠금과 사진 보호"
+    ],
+    "screenshots": [
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/the-world-of-kwonsu/1.png?raw=true",
+      "https://github.com/Kuneosu/image-repo/blob/main/k-library/the-world-of-kwonsu/2.png?raw=true"
+    ],
+    "highlights": [
+      "잠긴 글도 전체 건수와 독서 통계에 반영합니다. 공개 화면에는 해당 글의 본문과 사진이 나타나지 않습니다."
+    ],
+    "challenges": [
+      "잠긴 글의 문장이 검색 결과나 위키 설명에 남지 않도록 배포 시 공개 데이터를 따로 생성했습니다."
+    ],
+    "learnings": [
+      "완독 연도만 아는 책은 연간 합계에 포함하고, 월을 추정하지 않아 월별 통계의 기준을 지킬 수 있었습니다."
+    ],
+    "stars": 0,
+    "downloads": 0,
+    "contributors": 1,
+    "created_at": "2026-04-27 00:00:00.000000+00",
+    "updated_at": "2026-11-26 00:00:00.000000+00"
   }
 ] as const;
 
