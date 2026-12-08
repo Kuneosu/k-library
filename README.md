@@ -2,6 +2,12 @@
 
 Kuneosu의 사이드 프로젝트와 토이 프로젝트들을 체계적으로 관리하고 전시하는 개인 프로젝트 라이브러리입니다.
 
+## 프로젝트 스크린샷 연결하기
+
+[프로젝트별 데이터](data/projects/)와 스크린샷 원본은 다른 저장소에 있습니다. 예를 들어 [루빅스 큐브 프로젝트](data/projects/rubiks-cube-3d-web-application.json)의 `screenshots` 배열은 [image-repo의 rubiks-cube 폴더](https://github.com/Kuneosu/image-repo/tree/main/k-library/rubiks-cube)에 있는 `01.png`부터 `03.png`까지를 순서대로 참조합니다.
+
+스크린샷을 추가할 때는 이미지 저장소의 프로젝트 폴더와 파일명을 먼저 확인하고, 해당 프로젝트 JSON의 `screenshots` 배열에 같은 형식의 이미지 URL을 표시 순서대로 넣습니다. 기존 링크가 끊기지 않도록 대소문자·확장자·숫자 앞의 0까지 실제 파일명과 맞춥니다.
+
 ## ✨ 주요 기능
 
 ### 🏠 개발자 프로필
